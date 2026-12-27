@@ -200,6 +200,7 @@ export const portfolioData = {
       challenges:
         'Synchronizing reliable sensor acquisition cycles alongside scheduled medicine reminder notifications without missing alert windows.',
       image: '/images/projects/healthcare-monitoring.jpg',
+      imageFit: 'contain',
       imagePlaceholderLabel: 'Add photo: public/images/projects/healthcare-monitoring.jpg',
       githubUrl: 'https://github.com/your-github-username/iot-healthcare-monitoring',
       githubIsPlaceholder: true,
@@ -389,6 +390,72 @@ export const portfolioData = {
       liveDemoUrl: '',
       liveDemoIsPlaceholder: true,
     },
+    {
+      id: 'pick-and-place-rc-car',
+      title: 'Pick and Place Robotic RC Car',
+      categories: ['IoT', 'Embedded Systems'],
+      status: 'Completed / Academic Prototype',
+      shortDescription:
+        'Arduino Uno-based wireless robotic RC car with an articulated servo gripper arm operated via an HC-05 Bluetooth mobile controller app.',
+      overview:
+        'Combines a 2-wheel mobile robotic chassis with a multi-axis servo pick-and-place gripper arm controlled wirelessly from a smartphone app through an HC-05 Bluetooth module.',
+      architecture:
+        'Smartphone Bluetooth App → HC-05 Bluetooth Module → Arduino Uno (Motor & Servo PWM Control) → DC Drive Motors + Servo Robotic Arm & Gripper.',
+      technologies: [
+        'Arduino Uno',
+        'HC-05 Bluetooth',
+        'Servo Motors',
+        'Robotic Arm & Gripper',
+        'Embedded C',
+      ],
+      features: [
+        'Wireless directional RC movement controlled via smartphone Bluetooth interface',
+        'Multi-servo robotic arm and claw gripper for pick-and-place operations',
+        'Real-time command handling via HC-05 serial communication on Arduino Uno',
+      ],
+      challenges:
+        'Balancing power distribution across drive motors and multiple servo joints while keeping Bluetooth command responses smooth.',
+      image: '/images/projects/pick-and-place-rc-car.jpg',
+      imageFit: 'contain',
+      imagePlaceholderLabel: 'Add photo: public/images/projects/pick-and-place-rc-car.jpg',
+      githubUrl: 'https://github.com/your-github-username/pick-and-place-robotic-rc-car',
+      githubIsPlaceholder: true,
+      liveDemoUrl: '',
+      liveDemoIsPlaceholder: true,
+    },
+    {
+      id: 'aiot-smart-digital-twin',
+      title: 'AIoT Smart Digital Twin System',
+      categories: ['IoT', 'Embedded Systems', 'AI and Data Engineering'],
+      status: 'Completed / Prototype',
+      shortDescription:
+        'AIoT hardware-software system connecting multi-sensor embedded modules with real-time digital twin monitoring and intelligent state feedback.',
+      overview:
+        'Integrates embedded sensors (IR, ultrasonic, and alert modules) on breadboard and controller hardware with a connected monitoring pipeline to mirror physical device behavior in a digital twin workflow.',
+      architecture:
+        'Physical Multi-Sensor Node (IR, Ultrasonic, Buzzer) → Embedded Microcontroller → Telemetry Stream → Digital Twin Monitoring & Analytics.',
+      technologies: [
+        'AIoT',
+        'Embedded C',
+        'IR Sensors',
+        'Ultrasonic Sensor',
+        'Digital Twin Concepts',
+      ],
+      features: [
+        'Multi-sensor hardware interfacing for real-time physical state capture',
+        'Synchronized telemetry feed bridging physical hardware and digital representation',
+        'Automated threshold detection and local alert feedback',
+      ],
+      challenges:
+        'Synchronizing multi-sensor readings accurately and minimizing latency between physical state changes and digital updates.',
+      image: '/images/projects/aiot-smart-digital-twin.jpg',
+      imageFit: 'contain',
+      imagePlaceholderLabel: 'Add photo: public/images/projects/aiot-smart-digital-twin.jpg',
+      githubUrl: 'https://github.com/your-github-username/aiot-smart-digital-twin',
+      githubIsPlaceholder: true,
+      liveDemoUrl: '',
+      liveDemoIsPlaceholder: true,
+    },
   ],
 
   internships: [
@@ -422,9 +489,9 @@ export const portfolioData = {
     {
       id: 'codebind-technology',
       role: 'Web Development Intern',
-      company: 'CodeBind Technology',
-      location: 'Chennai',
-      period: 'Dates editable in portfolioData.js',
+      company: 'CodeBind Technologies',
+      location: 'T. Nagar, Chennai',
+      period: '23 June – 04 July 2025',
       status: 'Internship Experience',
       highlights: [
         'Hands-on web development experience',
@@ -471,9 +538,9 @@ export const portfolioData = {
       id: 'iot-internship-cert',
       type: 'Internship Certificate',
       title: 'IoT Internship Certificate',
-      issuer: 'Imbed Software, Karaikudi (May–June 2026)',
+      issuer: 'Imbed Software (MSME Registered) • 05 May – 05 June 2026',
       description:
-        'Certification recognizing hands-on IoT internship training in microcontroller programming, sensor integration, and embedded application testing.',
+        'Certificate of Completion for successfully completing the IoT Internship from May 05, 2026 to June 05, 2026 in microcontroller programming, sensor integration, and embedded application testing.',
       highlight: false,
       image: '/images/certificates/iot-internship-cert.jpg',
       placeholderLabel: 'Upload certificate image to public/images/certificates/iot-internship-cert.jpg',
@@ -482,9 +549,9 @@ export const portfolioData = {
       id: 'iot-course-cert',
       type: 'Course Completion Certificate',
       title: 'IoT Course Completion Certificate',
-      issuer: 'Issuer details editable in portfolioData.js',
+      issuer: 'Imbed Software (MSME Registered) • Apr 2024 – May 2026',
       description:
-        'Completed structured coursework covering IoT system architecture, microcontrollers, sensors, and connected device fundamentals.',
+        'Certificate of Completion for successfully completing the IoT Course from April 05, 2024 to May 20, 2026 covering IoT architecture, microcontrollers, sensors, and connected devices.',
       highlight: false,
       image: '/images/certificates/iot-course-cert.jpg',
       placeholderLabel: 'Upload certificate image to public/images/certificates/iot-course-cert.jpg',
@@ -493,23 +560,34 @@ export const portfolioData = {
       id: 'web-dev-internship-cert',
       type: 'Internship Certificate',
       title: 'Web Development Internship Certificate',
-      issuer: 'CodeBind Technology, Chennai',
+      issuer: 'CodeBind Technologies, Chennai • 23 June – 04 July 2025',
       description:
-        'Certification for completing Web Development Internship training focused on frontend web technologies.',
+        'Certificate of Internship (No: CBTINC232005250601) awarded for completing Web Development Internship training at CodeBind Technologies, Chennai from 23rd June 2025 to 04th July 2025.',
       highlight: false,
       image: '/images/certificates/web-dev-internship-cert.jpg',
       placeholderLabel: 'Upload certificate image to public/images/certificates/web-dev-internship-cert.jpg',
     },
     {
       id: 'vlsi-workshop',
-      type: 'Workshop Certificate',
+      type: 'Certificate of Appreciation • Workshop',
       title: 'VLSI Workshop',
-      issuer: 'Workshop details editable in portfolioData.js',
+      issuer: 'Imbed Software • 07 September 2024',
       description:
-        'Participated in a technical workshop on VLSI design concepts and semiconductor fundamentals.',
+        'Technical workshop focused on VLSI Design, Semiconductor Technology, and Integrated Circuit Development conducted on 07 September 2024.',
       highlight: false,
       image: '/images/certificates/vlsi-workshop.jpg',
       placeholderLabel: 'Upload certificate image to public/images/certificates/vlsi-workshop.jpg',
+    },
+    {
+      id: 'ai-ar-vr-webinar',
+      type: 'Certificate of Participation • Webinar',
+      title: 'Webinar: Artificial Intelligence in AR and VR',
+      issuer: 'Imbed Software (MSME Registered) • 29 June 2024',
+      description:
+        'Participated in the technical webinar on "Artificial Intelligence in AR and VR" issued by Imbed Software on 29-06-2024.',
+      highlight: false,
+      image: '/images/certificates/ai-ar-vr-webinar.jpg',
+      placeholderLabel: 'Upload certificate image to public/images/certificates/ai-ar-vr-webinar.jpg',
     },
   ],
 
@@ -547,15 +625,13 @@ export const portfolioData = {
       'Open to discussing IoT engineering projects, full-stack web development roles, internships, and technical collaborations.',
     email: 'ramusoundarya081105@gmail.com',
     emailIsPlaceholder: false,
-    phone: '8778087466',
     linkedin: 'https://www.linkedin.com/in/ramusoundaryar/',
     linkedinIsPlaceholder: false,
     github: 'https://github.com/ramusoundarya081105-lab',
     githubIsPlaceholder: false,
     resumePath: '/resume.pdf',
-    // Configure a real form endpoint (e.g. Formspree URL) to enable live submissions.
-    // Leaving this empty keeps the form honest and guides visitors to email directly.
-    formEndpoint: '',
+    // Formspree endpoint connected to ramusoundarya081105@gmail.com
+    formEndpoint: 'https://formspree.io/f/xeakvbwp',
   },
 
   navigation: [

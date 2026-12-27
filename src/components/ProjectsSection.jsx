@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
-function ProjectImage({ src, alt, placeholderLabel }) {
+function ProjectImage({ src, alt, placeholderLabel, fit = 'cover', position = 'object-top' }) {
   const [failed, setFailed] = useState(false);
 
   if (failed || !src) {
@@ -41,7 +41,9 @@ function ProjectImage({ src, alt, placeholderLabel }) {
       onError={() => setFailed(true)}
       loading="lazy"
       decoding="async"
-      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+      className={`w-full h-full ${
+        fit === 'contain' ? 'object-contain bg-navy-950' : `object-cover ${position}`
+      } transition-transform duration-500 group-hover:scale-105`}
     />
   );
 }
@@ -137,11 +139,13 @@ export default function ProjectsSection({ prefersReducedMotion }) {
               >
                 <div>
                   {/* Project Photo / Clean Placeholder */}
-                  <div className="relative h-48 w-full overflow-hidden bg-navy-900">
+                  <div className="relative h-52 w-full overflow-hidden bg-navy-950">
                     <ProjectImage
                       src={project.image}
                       alt={project.title}
                       placeholderLabel={project.imagePlaceholderLabel}
+                      fit={project.imageFit || 'cover'}
+                      position={project.imagePosition || 'object-top'}
                     />
                     <div className="absolute top-3 left-3 flex flex-wrap gap-1.5">
                       <span className="px-2.5 py-1 rounded-lg bg-[#050B18]/85 backdrop-blur-md border border-cyan-electric/35 text-[11px] font-mono text-cyan-electric">
@@ -268,11 +272,12 @@ export default function ProjectsSection({ prefersReducedMotion }) {
               className="relative w-full max-w-3xl rounded-3xl glass-panel border border-cyan-electric/35 overflow-hidden max-h-[90vh] flex flex-col"
             >
               {/* Modal Top Image */}
-              <div className="relative h-56 sm:h-64 w-full bg-navy-900 shrink-0">
+              <div className="relative h-64 sm:h-80 w-full bg-navy-950 shrink-0">
                 <ProjectImage
                   src={activeProject.image}
                   alt={activeProject.title}
                   placeholderLabel={activeProject.imagePlaceholderLabel}
+                  fit="contain"
                 />
                 <button
                   type="button"

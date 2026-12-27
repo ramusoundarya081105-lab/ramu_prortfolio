@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowUp, Cpu, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowUp, Cpu, Github, Linkedin, Mail } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Footer() {
@@ -64,15 +64,6 @@ export default function Footer() {
             >
               <Mail className="w-4 h-4" />
             </a>
-            {contact.phone && (
-              <a
-                href={`tel:${contact.phone}`}
-                aria-label="Phone"
-                className="p-2 rounded-xl glass-panel text-slate-silver hover:text-cyan-electric transition-colors"
-              >
-                <Phone className="w-4 h-4" />
-              </a>
-            )}
           </div>
         </div>
       </footer>

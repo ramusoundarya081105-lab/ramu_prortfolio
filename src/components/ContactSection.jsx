@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Mail,
-  Phone,
   Linkedin,
   Github,
   Download,
@@ -150,25 +149,6 @@ export default function ContactSection({ prefersReducedMotion }) {
                   </span>
                 </div>
               </a>
-
-              {contact.phone && (
-                <a
-                  href={`tel:${contact.phone}`}
-                  className="flex items-center gap-4 p-4 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-cyan-electric/45 transition-colors group"
-                >
-                  <div className="w-11 h-11 rounded-xl bg-cyan-electric/15 border border-cyan-electric/30 flex items-center justify-center text-cyan-electric shrink-0">
-                    <Phone className="w-5 h-5" />
-                  </div>
-                  <div className="min-w-0">
-                    <span className="block text-xs font-mono text-slate-silver uppercase">
-                      Phone
-                    </span>
-                    <span className="block text-sm font-medium text-slate-premium group-hover:text-cyan-electric truncate">
-                      {contact.phone}
-                    </span>
-                  </div>
-                </a>
-              )}
 
               <a
                 href={contact.linkedin}
